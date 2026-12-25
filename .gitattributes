@@ -32,3 +32,20 @@
 *.trtengine filter=lfs diff=lfs merge=lfs -text
 *.so filter=lfs diff=lfs merge=lfs -text
 *.flax filter=lfs diff=lfs merge=lfs -text
+# Groundwork: same line endings on every OS
+.groundwork/** text eol=lf
+AGENTS.md text eol=lf
+CLAUDE.md text eol=lf
+.claude/** text eol=lf
+.opencode/** text eol=lf
+.codex/** text eol=lf
+.cursor/** text eol=lf
+.gemini/** text eol=lf
+.agents/** text eol=lf
+GEMINI.md text eol=lf
+# Groundwork's own images: never rewrite their bytes (LFS rules above still apply)
+.groundwork/**/*.png -text
+.groundwork/**/*.jpg -text
+.groundwork/**/*.jpeg -text
+.groundwork/**/*.webp -text
+.groundwork/**/*.gif -text
