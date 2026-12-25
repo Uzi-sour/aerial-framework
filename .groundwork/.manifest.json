@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "files": {
+    ".claude/skills/gw/SKILL.md": "f8225ff2c3110172ff8508b8d26197886d7508f5e9fa3d3c9b650262ec754ad1",
+    ".groundwork/.gitignore": "f3976a7922a534fd1ca63dc4796907dfa6bc49fdfe3ec1ff454ac5967a6a7ce0",
+    ".groundwork/commands/gw.md": "e191c38aaa0c8b4feb2e8900e32a70dd578f3ca1768e80f82b67b25c7deccd60",
+    ".groundwork/config.schema.json": "aa78dcc72918a7d2fbe142d0572aefacaacd6b5b2500d448a0f1d2352eecd461",
+    ".groundwork/hooks/checkpoint.mjs": "10a5166adad6db2e222575c051414efc096f50a08c654535880985ca13fc3889",
+    ".groundwork/hooks/session-start.mjs": "e17a7e58757182191fa245c07f6eaf95c3fa5815e5b20e0832e07310a48affe6",
+    ".groundwork/lib/brief.mjs": "f458a073ed38730b1a63e9498dcec7e571c50a72144c156593ed5c206800202b",
+    ".groundwork/lib/checkpoint.mjs": "52756257443193b874be452817b95d6c680b191337ceffb8791cd260d57cb2cd",
+    ".groundwork/lib/compact.mjs": "ba19296458459e454ca9a2d76d9bc9a9dab7df7ed18bdcdda0da1f4d208ec1f8",
+    ".groundwork/lib/freshness.mjs": "53e70e0194ae362cefc2eca88c559489c3eaa57d047e2060bdb035c174ab1c18",
+    ".groundwork/lib/git.mjs": "0eaca59c69c2487b4023e4e7b7bedf7cb641f2a4227c12356ad8117faeb31f2a",
+    ".groundwork/lib/memory.mjs": "44e91983546fabdf69b11205987fb63257acf834acf645abca2fe8d1d24733d4",
+    ".groundwork/memory.md": "33b89bafdb26c8e4ba6607ad185b016441f347a4ec7b70314bbce901b8bc6afe",
+    ".groundwork/templates/AGENTS.md": "a2a12d1a0eb1ba04128b66d91cc7fd9b5f3243a4c7abe41c97b6a17d6d77bebd",
+    ".groundwork/templates/decision.md": "a9a604526c3fccbc896f5148b5f79c2f16f2879f8569e6ae5b92d966d050793c"
+  }
+}

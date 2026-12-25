@@ -1,0 +1,48 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.groundwork/hooks/session-start.mjs\" \"$CLAUDE_PROJECT_DIR\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.groundwork/hooks/checkpoint.mjs\" stop \"$CLAUDE_PROJECT_DIR\" claude-code --block-json",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.groundwork/hooks/checkpoint.mjs\" pre-compact \"$CLAUDE_PROJECT_DIR\" claude-code",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.groundwork/hooks/checkpoint.mjs\" session-end \"$CLAUDE_PROJECT_DIR\" claude-code",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
